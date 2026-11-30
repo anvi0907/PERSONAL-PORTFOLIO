@@ -76,7 +76,7 @@ git clone https://github.com/anvi0907/PERSONAL-PORTFOLIO.git
 
 The project is deployed on Netlify:
 
-https://personalportfolioanvi.netlify.app/
+https://resonant-semolina-b72f4d.netlify.app/
 
 ## Author
 
