@@ -2,7 +2,7 @@
 
 Welcome to my personal portfolio website! This project showcases my skills, projects, achievements, and passion for software development and web technologies.
 
-🔗 **Live Demo:** https://personalportfolioanvi.netlify.app/
+🔗 **Live Demo:** https://resonant-semolina-b72f4d.netlify.app/
 
 ## About
 
